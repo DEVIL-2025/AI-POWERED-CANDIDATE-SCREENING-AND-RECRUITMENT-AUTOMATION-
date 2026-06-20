@@ -88,8 +88,6 @@ This project streamlines the initial stages of the recruitment process by integr
 
 ## Author
 
-## Author
-
 **Harsh Vardhan Seth**
 
 * 🎓 B.Tech – Computer Science and Business Systems (6th Semester)
