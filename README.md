@@ -88,9 +88,12 @@ This project streamlines the initial stages of the recruitment process by integr
 
 ## Author
 
-**Harsh Vardhan Seth**
-B.Tech – Computer Science and Business Systems (6th Semester)
-Techno Main Salt Lake
+## Author
 
-Email: [harshvardhanseth729@gmail.com](mailto:harshvardhanseth729@gmail.com)
-LinkedIn: [LinkedIn Profile]
+**Harsh Vardhan Seth**
+
+* 🎓 B.Tech – Computer Science and Business Systems (6th Semester)
+* 🏫 Techno Main Salt Lake
+* 📧 Email: harshvardhanseth729@gmail.com
+* 💼 LinkedIn: https://www.linkedin.com/in/harsh-vardhan-seth-a30419288
+
