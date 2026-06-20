@@ -9,21 +9,53 @@ This project streamlines the initial stages of the recruitment process by integr
 ## Workflow
 
 
-Google Form
-      ↓
-Google Sheets
-      ↓
-Google Gemini AI
-      ↓
-JavaScript Code Node
-      ↓
-Decision Node
-     ↙              ↘
-Selected            Rejected
-     ↓                  ↓
-Selection Email   Rejection Email
-     ↓
-Update Selected Candidates Sheet
+## Workflow
+
+```text
+                +----------------+
+                |  Google Forms  |
+                +----------------+
+                         |
+                         v
+                +----------------+
+                | Google Sheets  |
+                +----------------+
+                         |
+                         v
+                +----------------+
+                | Google Gemini AI |
+                +----------------+
+                         |
+                         v
+                +----------------+
+                | JavaScript Code |
+                +----------------+
+                         |
+                         v
+                +----------------+
+                | Decision Node  |
+                +----------------+
+                   /          \
+                  /            \
+                 v              v
+      +----------------+   +----------------+
+      | Selected       |   | Rejected       |
+      | Candidates     |   | Candidates     |
+      +----------------+   +----------------+
+               |                    |
+               v                    v
+      +----------------+   +----------------+
+      | Selection      |   | Rejection      |
+      | Email          |   | Email          |
+      +----------------+   +----------------+
+               |
+               v
+      +------------------------+
+      | Selected Candidates    |
+      | Google Sheet Database  |
+      +------------------------+
+```
+
 
 
 ## Technologies Used
